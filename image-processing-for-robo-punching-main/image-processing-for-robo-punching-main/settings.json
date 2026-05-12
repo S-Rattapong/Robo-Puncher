@@ -1,0 +1,68 @@
+{
+    "ip": [
+        "192",
+        "168",
+        "3",
+        "250"
+    ],
+    "port": 502,
+    "display_scale": 0.6,
+    "preprocess_1": {
+        "brightness": 0,
+        "contrast": 1.0,
+        "hue_shift": 0,
+        "sat_scale": 1.0
+    },
+    "detection_1": {
+        "inner_r": 94,
+        "outer_r": 134,
+        "cx_offset": -9,
+        "cy_offset": -12
+    },
+    "hsv_1": {
+        "lower": [
+            100,
+            0,
+            40
+        ],
+        "upper": [
+            145,
+            255,
+            255
+        ]
+    },
+    "preprocess_2": {
+        "brightness": 14,
+        "contrast": 0.9166666666666666,
+        "hue_shift": 0,
+        "sat_scale": 1.0
+    },
+    "detection_2": {
+        "inner_r": 100,
+        "outer_r": 187,
+        "cx_offset": 19,
+        "cy_offset": -19
+    },
+    "hsv_2": {
+        "lower": [
+            12,
+            77,
+            78
+        ],
+        "upper": [
+            154,
+            255,
+            255
+        ]
+    },
+    "detection": {
+        "confirm_frames": 5
+    },
+    "motor": {
+        "ppr": 3600,
+        "auto_rpm": 4500.0,
+        "jog_rpm": 4500.0,
+        "jog_step": 1000.0,
+        "inverse_dir": false
+    }
+}
